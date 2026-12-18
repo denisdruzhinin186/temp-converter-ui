@@ -32,10 +32,11 @@
 
 # npm ci
 
-# npm run dev
+# npm run dev (npm run dev -- --host)
 
 
-# Откройте в браузере адрес из строки `Local:` (обычно `http://localhost:5173/`).
+# Откройте в браузере адрес из строки `Local:` (обычно `http://localhost:5173/`)
+У меня работает через npm run dev -- --host (Vite с открытым доступом).
 
 # 
 
