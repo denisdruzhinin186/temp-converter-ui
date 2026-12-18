@@ -30,7 +30,7 @@
 
 # Нужен Node.js. Из папки моего проекта выполнить команды :
 
-# npm ci
+# cd C:\Users\Druzh\Desktop\lab7\temp-converter-ui
 
 # npm run dev
 
